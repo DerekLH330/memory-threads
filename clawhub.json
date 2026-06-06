@@ -1,0 +1,23 @@
+{
+  "name": "memory-threads",
+  "displayName": "Reverie · 心迹 — memory-threads skill",
+  "version": "1.0.0",
+  "description": "Three-layer memory architecture that lets AI agents track conversation topics across sessions. Replaces flat daily logs with topic-indexed longitudinal memory — the agent remembers what matters, not just what happened yesterday.",
+  "author": "DerekLH330",
+  "license": "MIT",
+  "pricing": {
+    "model": "free"
+  },
+  "tags": [
+    "memory",
+    "conversation",
+    "context",
+    "long-term",
+    "agent-enhancement",
+    "topic-tracking",
+    "narrative-memory",
+    "dual-mode"
+  ],
+  "minOpenClawVersion": "1.0.0",
+  "repository": "https://github.com/DerekLH330/memory-threads"
+}
